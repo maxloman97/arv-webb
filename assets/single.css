@@ -63,9 +63,9 @@
 .post-more-link{display:grid;grid-template-columns:170px minmax(0,1fr) 180px 24px;gap:32px;align-items:start;padding:36px 0}
 .post-more-link time{padding-top:6px;color:#afb2ce;font-size:15px;font-weight:420;font-variant-numeric:tabular-nums}
 .post-more-body{display:flex;flex-direction:column;gap:10px}
-.post-more-title{color:#f4f5f9;font-size:clamp(21px,1.7vw,24px);font-weight:480;line-height:1.18;letter-spacing:-.01em}
-.post-more-excerpt{max-width:40em;color:#c3c3cc;font-size:17px;font-weight:360;line-height:1.55}
-.post-more-author{display:flex;align-items:center;gap:10px;padding-top:4px;color:#d4d5de;font-size:15px;font-weight:420;white-space:nowrap}
+.post-more-title{color:#f4f5f9;font-size:clamp(21px,1.7vw,24px);font-weight:480;line-height:1.18;letter-spacing:-.01em;text-wrap:balance}
+.post-more-excerpt{max-width:40em;color:#c3c3cc;font-size:17px;font-weight:360;line-height:1.55;text-wrap:balance}
+.post-more-author{display:flex;align-items:center;align-self:center;gap:10px;padding-top:0;color:#d4d5de;font-size:15px;font-weight:420;white-space:nowrap}
 .post-more-author .post-avatar{width:32px;height:32px}
 .post-more-arrow{padding-top:6px;color:#afb2ce;font-size:22px;line-height:1;transition:transform .2s,color .2s}
 .post-more-link:hover .post-more-arrow{transform:translateX(4px);color:#f4f5f9}
