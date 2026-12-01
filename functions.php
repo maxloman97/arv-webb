@@ -93,6 +93,9 @@ function arvinge_author_role($user_id) {
 }
 
 function arvinge_author_bio($user_id) {
+    if (arvinge_author_name($user_id) === 'Johan Zetterstedt') {
+        return 'Johan utvecklar professionella mötesplatser som bygger relationer och öppnar för nya affärer. Han har mångårig erfarenhet av att samla företrädare för privat och offentlig sektor samt akademin kring frågor som driver branscher och marknader framåt.';
+    }
     $bio = trim((string) get_the_author_meta('description', $user_id));
     if ($bio !== '') {
         return arvinge_author_name($user_id) === 'Max Loman' ? str_replace('Max Loman', 'Max', $bio) : $bio;
@@ -101,7 +104,6 @@ function arvinge_author_bio($user_id) {
         'Pär Johansson' => 'Efter mer än tjugo år som copywriter och kommunikationsrådgivare hjälper Pär företag att hitta berättelser som stärker affären.',
         'Max Loman' => 'Max arbetar med design, webb och teknik och hjälper Arvinges kunder att föra idéer hela vägen ut på marknaden.',
         'Alice Holmgren' => 'Alice arbetar med research och affärsanalys för att ge idéer en stabilare grund.',
-        'Johan Zetterstedt' => 'Johan utvecklar mötesplatser som bygger relationer och öppnar för nya affärer.',
     ];
     $name = arvinge_author_name($user_id);
     return isset($bios[$name]) ? $bios[$name] : '';
