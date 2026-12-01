@@ -117,12 +117,12 @@ button,input{font-family:inherit}
 .feat:hover .fmore svg{transform:translateX(3px)}
 .posts{list-style:none;margin:56px 0 0;padding:0;border-top:1px solid #32323B}
 .posts li{border-bottom:1px solid #32323B}
-.post{display:grid;grid-template-columns:170px minmax(0,1fr) 110px 24px;gap:32px;align-items:start;padding:36px 0;transition:background .25s}
+.post{display:grid;grid-template-columns:170px minmax(0,1fr) 180px 24px;gap:32px;align-items:start;padding:36px 0;transition:background .25s}
 .pdate{padding-top:6px;font-size:15px;font-weight:420;color:#AFB2CE;font-variant-numeric:tabular-nums}
 .pbody{display:flex;flex-direction:column;gap:10px}
 .ptitle{font-size:clamp(21px,1.7vw,24px);font-weight:480;line-height:1.18;letter-spacing:-.01em;color:#F4F5F9;transition:color .2s}
 .pex{max-width:40em;font-size:17px;font-weight:360;line-height:1.55;color:#C3C3CC}
-.pauth{display:flex;align-items:center;gap:10px;padding-top:4px;font-size:15px;font-weight:420;color:#D4D5DE}
+.pauth{display:flex;align-items:center;gap:10px;padding-top:4px;font-size:15px;font-weight:420;color:#D4D5DE;white-space:nowrap}
 .parr{padding-top:6px;color:#AFB2CE;transition:transform .25s var(--ease),color .25s}
 .post:hover .parr{transform:translateX(4px);color:#F4F5F9}
 .post:hover .ptitle{color:#ffffff}
