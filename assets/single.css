@@ -23,7 +23,7 @@
 .post-prose>*:first-child{margin-top:0}
 .post-prose p{margin:0 0 24px}
 .post-prose>p:first-child,.post-prose .post-lead{margin-bottom:40px;font-size:clamp(21px,1.8vw,24px);font-weight:400;line-height:1.5;color:#ededf3}
-.post-5897 .post-prose>p:first-child{font-size:inherit;line-height:inherit}
+.post-5897 .post-prose>p:first-child{font-size:inherit;line-height:inherit;color:inherit}
 .post-5897 .post-prose>p:first-child strong{font-size:clamp(21px,1.8vw,24px);line-height:1.5}
 .post-prose h2{margin:64px 0 18px;font-size:clamp(28px,2.6vw,38px);font-weight:480;line-height:1.1;letter-spacing:-.015em;color:#f4f5f9}
 .post-prose h3{margin:42px 0 16px;font-size:clamp(24px,2.2vw,30px);font-weight:480;line-height:1.16;color:#f4f5f9}
