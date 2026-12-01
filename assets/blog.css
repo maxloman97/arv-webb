@@ -123,7 +123,7 @@ button,input{font-family:inherit}
 .ptitle{font-size:clamp(21px,1.7vw,24px);font-weight:480;line-height:1.18;letter-spacing:-.01em;color:#F4F5F9;text-wrap:balance;transition:color .2s}
 .pex{max-width:40em;font-size:17px;font-weight:360;line-height:1.55;color:#C3C3CC;text-wrap:balance}
 .pauth{display:flex;align-items:center;align-self:center;gap:10px;padding-top:0;font-size:15px;font-weight:420;color:#D4D5DE;white-space:nowrap}
-.parr{padding-top:6px;color:#AFB2CE;transition:transform .25s var(--ease),color .25s}
+.parr{align-self:center;color:#AFB2CE;transition:transform .25s var(--ease),color .25s}
 .post:hover .parr{transform:translateX(4px);color:#F4F5F9}
 .post:hover .ptitle{color:#ffffff}
 
@@ -193,8 +193,8 @@ button,input{font-family:inherit}
   .post{grid-template-columns:minmax(0,1fr) 24px;gap:12px 16px;padding:28px 0}
   .pdate{grid-column:1 / -1;padding-top:0;font-size:14px}
   .pbody{grid-column:1}
-  .pauth{grid-column:1;padding-top:4px}
-  .parr{grid-column:2;grid-row:2;align-self:start;padding-top:6px}
+  .pauth{grid-column:1;grid-row:3;padding-top:4px}
+  .parr{grid-column:2;grid-row:3}
   .ptitle{font-size:21px}
   .pex{font-size:16px}
 }
